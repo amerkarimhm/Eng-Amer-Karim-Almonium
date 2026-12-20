@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ألمنيوم · حاسبة شبابيك وأبواب الألمنيوم — Eng Amer Karim</title>
+<meta name="description" content="حاسبة ألمنيوم: طول القطاع ووزنه من محيط الوحدة والضلف، مساحة الزجاج ووزنه، الكوالين والمفصلات، والوزن الكلي ووزن المتر المربع. Eng Amer Karim">
+<meta name="author" content="Eng Amer Karim">
+<meta property="og:title" content="ألمنيوم · حاسبة شبابيك وأبواب الألمنيوم — Eng Amer Karim">
+<meta property="og:description" content="المقاس والضلف — والقطاع والزجاج والوزن.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Almonium/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": { "@type": "Country", "name": "Egypt" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Qalyubia", "addressCountry": "EG" },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0c1014;--bg2:#121a21;--card:#16202a;--card2:#1b2833;--line:#273540;
+  --txt:#e9f0f4;--mut:#8fa3b0;--grn:#57c98b;--grn2:#8ff0b8;--amb:#f0b429;--red:#ef5b5b;--blu:#6aa9ff;
+  --r:16px;--sh:0 12px 30px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 560px at 72% -10%,#182530 0%,var(--bg) 55%) fixed;color:var(--txt);
+  font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,system-ui,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+a{color:var(--grn2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:40;backdrop-filter:blur(10px);background:rgba(12,16,20,.88);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;white-space:nowrap}
+.badge{border:1px solid var(--grn);color:var(--grn2);border-radius:999px;padding:1px 9px;font-size:.74rem;letter-spacing:.5px;font-weight:700}
+.nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0;font-size:.92rem;flex-wrap:wrap}
+.nav ul a{color:var(--mut)}.nav ul a:hover{color:var(--txt);text-decoration:none}
+.snd{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:5px 12px;font:inherit;font-size:.8rem;cursor:pointer}
+.snd[aria-pressed="true"]{color:var(--grn2);border-color:var(--grn)}
+.hero{padding:36px 0 8px}
+.hero .inner{display:grid;grid-template-columns:1.02fr .98fr;gap:32px;align-items:center}
+.kicker{color:var(--grn2);font-size:.85rem;letter-spacing:.6px;margin-bottom:6px}
+h1{font-size:clamp(1.65rem,3.3vw,2.5rem)}
+.lead{color:var(--mut);font-size:1.01rem;max-width:52ch}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:4px 11px;font-size:.8rem}
+.scene{position:relative;height:330px;width:100%;max-width:470px;margin-inline:auto;border:1px solid var(--line);border-radius:var(--r);
+  background:linear-gradient(180deg,#16222c,#0e161c 70%);overflow:hidden;box-shadow:var(--sh)}
+.scene svg{display:block;width:100%;height:100%}
+.cap{position:absolute;top:10px;right:12px;text-align:right;font-size:.7rem;color:var(--mut);line-height:1.5;pointer-events:none}
+.cap b{display:block;color:#dbe9f1;font-size:.78rem}
+.sbadge{position:absolute;left:12px;top:12px;background:rgba(87,201,139,.14);border:1px solid rgba(87,201,139,.45);color:#9ff0c4;
+  border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:700;direction:rtl}
+.sbadge.warn{background:rgba(239,91,91,.15);border-color:rgba(239,91,91,.5);color:#ffb4b4}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.calc{margin:24px 0 38px;padding:22px}
+.calc h2{font-size:1.2rem;margin-bottom:12px}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.presets button{border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:999px;padding:6px 14px;font:inherit;font-size:.85rem;cursor:pointer;transition:.18s}
+.presets button:hover{border-color:var(--grn);color:var(--grn2)}
+.presets button.cmp{border-style:dashed;opacity:.8}
+.presets button.on{background:rgba(87,201,139,.15);border-color:var(--grn);color:var(--grn2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 22px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f label{font-size:.88rem;color:var(--mut)}
+.f .row{display:flex;align-items:center;gap:10px}
+.f input[type=number],.f select{background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font:inherit;font-size:.95rem;width:100%}
+.f input[type=range]{width:100%;accent-color:var(--grn)}
+.f .val{min-width:92px;text-align:left;font-weight:700;color:var(--grn2);direction:ltr}
+.hint{font-size:.76rem;color:#728896}
+.res{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.kpi{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:13px}
+.kpi .k{font-size:.77rem;color:var(--mut)}
+.kpi .v{font-size:1.2rem;font-weight:800;color:var(--grn2);margin-top:2px}
+.kpi .u{font-size:.74rem;color:var(--mut);font-weight:400}
+.kpi.hero-k{border-color:rgba(240,180,41,.55);background:rgba(240,180,41,.08)}
+.kpi.hero-k .v{color:var(--amb)}
+.note{margin-top:14px;border-right:3px solid var(--grn);background:rgba(87,201,139,.07);padding:10px 14px;border-radius:0 10px 10px 0;font-size:.88rem;color:#cfe0e9}
+.note.warn{border-color:var(--red);background:rgba(239,91,91,.09);color:#ffc9c9}
+section.blk{padding:32px 0;border-top:1px solid var(--line)}
+section.blk h2{font-size:1.28rem}
+.muted{color:var(--mut)}
+table.dt{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:10px}
+table.dt th,table.dt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+table.dt th{color:var(--mut);font-size:.8rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0;display:grid;gap:11px}
+.steps li{counter-increment:s;position:relative;padding-right:44px;font-size:.93rem;color:#cfdde6}
+.steps li::before{content:counter(s);position:absolute;right:0;top:2px;width:28px;height:28px;border-radius:50%;background:rgba(87,201,139,.14);
+  border:1px solid var(--grn);color:var(--grn2);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--mut);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;margin-top:18px;font-size:.86rem;color:var(--mut)}
+.finner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+@media(max-width:900px){
+  .hero .inner{grid-template-columns:1fr;gap:20px}
+  .scene{height:310px;width:100%;max-width:430px;margin-inline:auto}
+  .cap{display:none}
+  .nav ul{display:none}
+  .grid{grid-template-columns:1fr}
+  .res{grid-template-columns:1fr 1fr}
+  .calc{padding:16px}
+}
+@media(max-width:420px){.res{grid-template-columns:1fr}}
+
+.scene .wv{animation:pulse 2.4s ease-out infinite}
+.scene .wv.b{animation-delay:.8s}.scene .wv.c{animation-delay:1.6s}
+@keyframes pulse{0%{opacity:.15;transform:scale(.92)}45%{opacity:.85}100%{opacity:0;transform:scale(1.12)}}
+.scene svg .wv{transform-origin:60px 150px}
+.chart{width:100%;height:auto;display:block;margin-top:10px}
+.chart text{font-size:9px;fill:#8fa3b0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">Eng Amer Karim</div>
+    <ul>
+      <li><a href="#calc">الحاسبة</a></li>
+      <li><a href="#det">الكميات</a></li>
+      <li><a href="#method">طريقة الحساب</a></li>
+      <li><a href="#faq">أسئلة شائعة</a></li>
+      <li><a href="docs.html">التوثيق</a></li>
+    </ul>
+    <button class="snd" id="sndBtn" aria-pressed="false" type="button">الصوت: مقفول</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="inner">
+      <div>
+        <div class="kicker">تشطيب · ألمنيوم</div>
+        <h1>ألمنيوم — حاسبة الشبابيك والأبواب</h1>
+        <p class="lead">اكتب مقاس الوحدة وعدد الضلف ووزن القطاع، والحاسبة تطلع طول القطاع الكلي ووزنه، ومساحة الزجاج ووزنه، وعدد الكوالين والمفصلات، والوزن الكلي للوحدة ووزن المتر المربع.</p>
+        <div class="chips">
+          <span class="chip">طول القطاع</span>
+          <span class="chip">وزن القطاع</span>
+          <span class="chip">الزجاج</span>
+          <span class="chip">الوزن لكل م²</span>
+        </div>
+      </div>
+
+      <div class="scene" id="scene" aria-label="شباك ألمنيوم بضلفتين وقطاعات وزجاج">
+        <svg id="svg" viewBox="0 0 460 320" preserveAspectRatio="xMidYMid meet" role="img">
+          <defs>
+            <linearGradient id="gSky13" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#101a22"/><stop offset="1" stop-color="#0c1218"/>
+            </linearGradient>
+            <linearGradient id="gGlass2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#7fd4ff" stop-opacity=".28"/><stop offset=".5" stop-color="#bfe9ff" stop-opacity=".12"/><stop offset="1" stop-color="#7fd4ff" stop-opacity=".28"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="460" height="320" fill="url(#gSky13)"/>
+          <g id="gFrame2"></g>
+          <g id="gSash"></g>
+          <g id="gDims"></g>
+          <g id="gLabels"></g>
+        </svg>
+        <div class="cap"><b>منظر</b>الرسم بمقياس تخطيطي</div>
+        <div class="sbadge" id="sbadge">—</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel calc" id="calc">
+    <h2>بيانات الوحدة</h2>
+    <div class="presets" id="presets">
+      <button type="button" data-p="win">شباك ١٫٤ × ١٫٤</button>
+      <button type="button" data-p="door">باب ١٫٠ × ٢٫٢</button>
+      <button type="button" data-p="wide">شباك ٢٫٤ × ١٫٦</button>
+      <button type="button" data-p="tall">واجهة ١٫٢ × ٢٫٤</button>
+    </div>
+
+    <div class="grid">
+      <div class="f">
+        <label for="cnt">عدد الوحدات</label>
+        <div class="row"><input type="range" id="cnt" min="1" max="60" step="1" value="1"><input type="number" id="cntN" min="1" max="60" step="1" value="1"><span class="val" id="cntV">١</span></div>
+      </div>
+      <div class="f">
+        <label for="w">عرض الوحدة — م</label>
+        <div class="row"><input type="range" id="w" min="0.5" max="4" step="0.05" value="1.4"><input type="number" id="wN" min="0.5" max="4" step="0.05" value="1.4"><span class="val" id="wV">١٫٤٠</span></div>
+      </div>
+
+      <div class="f">
+        <label for="h">ارتفاع الوحدة — م</label>
+        <div class="row"><input type="range" id="h" min="0.5" max="3.2" step="0.05" value="1.4"><input type="number" id="hN" min="0.5" max="3.2" step="0.05" value="1.4"><span class="val" id="hV">١٫٤٠</span></div>
+      </div>
+      <div class="f">
+        <label for="sash">عدد الضلف</label>
+        <div class="row"><input type="range" id="sash" min="1" max="4" step="1" value="2"><input type="number" id="sashN" min="1" max="4" step="1" value="2"><span class="val" id="sashV">٢</span></div>
+      </div>
+
+      <div class="f">
+        <label for="pw">وزن القطاع — كجم/م</label>
+        <div class="row"><input type="range" id="pw" min="0.8" max="4" step="0.05" value="1.6"><input type="number" id="pwN" min="0.8" max="4" step="0.05" value="1.6"><span class="val" id="pwV">١٫٦٠</span></div>
+        <span class="hint">قطاع سحاب معتاد ١٫٤–٢ كجم/م · ثقيل ٢٫٥+.</span>
+      </div>
+      <div class="f">
+        <label for="gt">سماكة الزجاج — مم</label>
+        <div class="row"><input type="range" id="gt" min="4" max="12" step="1" value="6"><input type="number" id="gtN" min="4" max="12" step="1" value="6"><span class="val" id="gtV">٦</span></div>
+        <span class="hint">السماكة المناسبة من حاسبة ٢١١ «زجاج» حسب المساحة والرياح.</span>
+      </div>
+
+      <div class="f">
+        <label for="type">نوع الفتح</label>
+        <select id="type">
+          <option value="slide" selected>سحاب</option>
+          <option value="hinged">مفصلي</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="glass%">نسبة الزجاج من الوحدة</label>
+        <div class="row"><input type="range" id="gr" min="0.6" max="0.95" step="0.05" value="0.85"><input type="number" id="grN" min="0.6" max="0.95" step="0.05" value="0.85"><span class="val" id="grV">٠٫٨٥</span></div>
+      </div>
+    </div>
+
+    <div class="res" id="res">
+      <div class="kpi hero-k"><div class="k">وزن الوحدة</div><div class="v" id="oW">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">طول القطاع</div><div class="v" id="oL">—<span class="u"> م</span></div></div>
+      <div class="kpi"><div class="k">وزن القطاع</div><div class="v" id="oPw">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">مساحة الزجاج</div><div class="v" id="oGA">—<span class="u"> م²</span></div></div>
+      <div class="kpi"><div class="k">وزن الزجاج</div><div class="v" id="oGw">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">الكوالين / المفصلات</div><div class="v" id="oHw" style="font-size:1rem">—</div></div>
+      <div class="kpi"><div class="k">الوزن لكل م²</div><div class="v" id="oWm">—<span class="u"> كجم/م²</span></div></div>
+      <div class="kpi"><div class="k">الإجمالي للعدد</div><div class="v" id="oTot" style="font-size:1rem">—</div></div>
+    </div>
+    <div class="note" id="note">الحساب على محيط الوحدة + محيط كل ضلفة + القوائم الوسطى لطول القطاع، ومساحة الزجاج = نسبة من مساحة الوحدة. أوزان القطاعات والزجاج تقديرية للكميات، والتصنيع الفعلي حسب نظام القطاع من المصنّع.</div>
+  </section>
+
+  <section class="blk" id="det">
+    <h2>الكميات خطوة بخطوة</h2>
+    <p class="muted">القطاع هو اللي بيتحسب بالمتر الطولي، والزجاج بالمتر المربع، والكوالين والمفصلات بالعدد. أي زيادة في الضلف بتزوّد القطاع (إطار لكل ضلفة) والمفصلات.</p>
+    <div class="panel" style="padding:6px 14px 14px">
+      <table class="dt" id="detTbl">
+        <thead><tr><th>البند</th><th>القيمة</th><th>من فين</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="blk" id="method">
+    <h2>إزاي بنحسب</h2>
+    <ol class="steps">
+      <li><b>محيط الوحدة:</b> ٢ × (العرض + الارتفاع) — الإطار الخارجي.</li>
+      <li><b>محيط الضلفة:</b> ٢ × (عرض الضلفة + الارتفاع) لكل ضلفة.</li>
+      <li><b>القوائم الوسطى:</b> (عدد الضلف − ١) × الارتفاع.</li>
+      <li><b>طول القطاع:</b> محيط الوحدة + مجموع محيطات الضلف + القوائم.</li>
+      <li><b>وزن القطاع:</b> الطول × وزن المتر.</li>
+      <li><b>الزجاج:</b> مساحة الوحدة × نسبة الزجاج، ووزنه = المساحة × السماكة × ٢٫٥.</li>
+      <li><b>الكوالين:</b> واحد لكل ضلفة. <b>المفصلات:</b> ٣ لكل ضلفة في المفصلي، وصفر في السحاب.</li>
+    </ol>
+  </section>
+
+  <section class="blk" id="faq">
+    <h2>أسئلة شائعة</h2>
+    <details><summary>ليه القطاع بيتحسب بالمتر الطولي؟</summary><p>لأن الألمنيوم بيتباع بالمتر أو بالكيلو حسب المصنع. طول القطاع بيحدد الوزن، والوزن بيحدد السعر والتكلفة.</p></details>
+    <details><summary>الضلفة الزيادة بتزوّد القطاع قد إيه؟</summary><p>كل ضلفة بتضيف إطار كامل حواليها (٢ × (عرض الضلفة + الارتفاع)) + قائمة وسطى. عشان كده الشباك بـ٣ ضلف أغلى من ضلفتين بنفس المقاس.</p></details>
+    <details><summary>وزن المتر المربع بيطلع كام؟</summary><p>الشباك السحاب المعتاد ٢٠–٣٠ كجم/م²، والباب الألمنيوم بالزجاج السميك ٣٥–٤٥. لو أعلى من كده راجع وزن القطاع أو سماكة الزجاج.</p></details>
+    <details><summary>المفصلات ليه ٣ لكل ضلفة؟</summary><p>لأن الضلفة المفصلية بتتحمل وزنها ووزن الزجاج. أقل من ٣ مفصلات بيخلي الضلفة تنزل من الكالون مع الوقت، والضلفة الطويلة بتحتاج ٤.</p></details>
+    <details><summary>الحساب ده يشمل السيلكون والاكسسوار؟</summary><p>لأ. السيلكون والشرائط المطاطية والمسامير بتتحسب بالطول أو بالعلبة حسب المشروع، والكوالين والمفصلات هنا عدد فقط.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap finner">
+    <div>Eng Amer Karim — حاسبة الشبابيك والأبواب الألمنيوم · <a href="docs.html">التوثيق</a></div>
+    <div>
+      <a href="https://eng-amer-karim.vercel.app/">الموقع</a> ·
+      <a href="https://cv-amer.vercel.app/">السيرة الذاتية</a> ·
+      <a href="https://github.com/amerkarimhm">GitHub</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+"use strict";
+var LAT="0123456789";var AR="٠١٢٣٤٥٦٧٨٩";
+function ar(v,d){ if(v===null||v===undefined||isNaN(v)) return "—";
+  var s=Number(v).toFixed(d===undefined?1:d); var neg=s.charAt(0)==="-"; if(neg) s=s.slice(1);
+  var out=""; for(var i=0;i<s.length;i++){var c=s.charAt(i); var k=LAT.indexOf(c); out += (k>=0? AR.charAt(k) : (c==="."? "٫":c));}
+  return (neg?"−":"")+out; }
+function el(t,a){var e=document.createElementNS("http://www.w3.org/2000/svg",t); for(var k in a) e.setAttribute(k,a[k]); return e;}
+function $(id){return document.getElementById(id);}
+function num(id){var v=parseFloat($(id).value); return isNaN(v)?0:v;}
+function clampVal(id,dec){
+  var e=$(id); if(!e) return 0;
+  var v=parseFloat(e.value);
+  if(isNaN(v)) v=(e.defaultValue!==""?parseFloat(e.defaultValue):0)||0;
+  var mn=parseFloat(e.min), mx=parseFloat(e.max);
+  if(isFinite(mn)&&v<mn) v=mn;
+  if(isFinite(mx)&&v>mx) v=mx;
+  e.value=v;
+  var rid=id.replace(/N$/,""), r=$(rid);
+  if(r&&r!==e&&r.type==="range") r.value=v;
+  var vv=$(rid+"V"); if(vv) vv.textContent=ar(v,dec===undefined?1:dec);
+  return v;
+}
+
+function compute(){
+  var cnt=clampVal("cntN",0), W=clampVal("wN",2), H=clampVal("hN",2);
+  var sashes=clampVal("sashN",0), pw=clampVal("pwN",1);
+  var gt=clampVal("gtN",0), type=$("type").value, gr=clampVal("grN",2);
+  var perUnit=2*(W+H);
+  var sashW=W/sashes;
+  var perSash=2*(sashW+H);
+  var mull=(sashes-1)*H;
+  var profL=perUnit+sashes*perSash+mull;
+  var profW=profL*pw;
+  var area=W*H;
+  var glassA=area*gr;
+  var glassW=glassA*(gt/1000)*2500;
+  var unitW=profW+glassW;
+  var locks=sashes, hinges= type==="hinged"? sashes*3 : 0;
+  var wm=unitW/area;
+  var o={cnt:cnt,W:W,H:H,sashes:sashes,pw:pw,gt:gt,type:type,gr:gr,perUnit:perUnit,sashW:sashW,perSash:perSash,
+    mull:mull,profL:profL,profW:profW,area:area,glassA:glassA,glassW:glassW,unitW:unitW,locks:locks,hinges:hinges,wm:wm};
+  window.__almonium=o;
+
+  $("oW").innerHTML=ar(unitW,1)+'<span class="u"> كجم</span>';
+  $("oL").innerHTML=ar(profL,2)+'<span class="u"> م</span>';
+  $("oPw").innerHTML=ar(profW,1)+'<span class="u"> كجم</span>';
+  $("oGA").innerHTML=ar(glassA,2)+'<span class="u"> م²</span>';
+  $("oGw").innerHTML=ar(glassW,1)+'<span class="u"> كجم</span>';
+  $("oHw").textContent=ar(locks,0)+" كوالين · "+ar(hinges,0)+" مفصلة";
+  $("oWm").innerHTML=ar(wm,1)+'<span class="u"> كجم/م²</span>';
+  $("oTot").textContent=ar(cnt,0)+" وحدة · "+ar(unitW*cnt,0)+" كجم · "+ar(profL*cnt,1)+" م قطاع";
+  var st=$("oState"), note=$("note");
+  var heavy = wm>45;
+  if(st){ st.textContent = heavy? "وزن عالي" : "سليم"; st.style.color = heavy? "#f0b429":"#8ff0b8"; }
+  note.className="note"+(heavy?" warn":"");
+  note.textContent = heavy
+    ? "الوزن "+ar(wm,1)+" كجم/م² أعلى من المعتاد (٢٠–٤٥). راجع وزن القطاع أو سماكة الزجاج."
+    : "الوحدة "+ar(W,2)+"×"+ar(H,2)+" م: قطاع "+ar(profL,2)+" م بوزن "+ar(profW,1)+" كجم، وزجاج "+ar(glassA,2)+" م² بوزن "+ar(glassW,1)+" كجم. الوزن الكلي "+ar(unitW,1)+" كجم ("+ar(wm,1)+" كجم/م²).";
+  $("sbadge").className="sbadge"+(heavy?" warn":"");
+  $("sbadge").textContent=ar(unitW,1)+" كجم · "+ar(wm,1)+" كجم/م²";
+  drawScene(o);
+  drawTable(o);
+}
+
+var gFrame2=$("gFrame2"), gSash=$("gSash"), gDims=$("gDims"), gLabels=$("gLabels");
+function drawScene(o){
+  gFrame2.textContent=""; gSash.textContent=""; gDims.textContent=""; gLabels.textContent="";
+  var maxW=210, maxH=200;
+  var s=Math.min(maxW/o.W, maxH/o.H);
+  var pw=Math.max(70,o.W*s), ph=Math.max(70,o.H*s);
+  var x0=210-pw/2, y0=160-ph/2;
+  gFrame2.appendChild(el("rect",{x:x0-10,y:y0-10,width:pw+20,height:ph+20,fill:"#1a2730",stroke:"#5b7484","stroke-width":"1.2"}));
+  gFrame2.appendChild(el("rect",{x:x0,y:y0,width:pw,height:ph,fill:"url(#gGlass2)",stroke:"#8fa3b0","stroke-width":"6"}));
+  var n=o.sashes, sw=pw/n;
+  for(var i=1;i<n;i++){
+    gSash.appendChild(el("line",{x1:x0+i*sw,y1:y0,x2:x0+i*sw,y2:y0+ph,stroke:"#8fa3b0","stroke-width":"5"}));
+  }
+  for(var j=0;j<n;j++){
+    var sx=x0+j*sw+5;
+    var p=el("rect",{x:sx,y:y0+5,width:sw-10,height:ph-10,fill:"none",stroke:"#a9bcc7","stroke-width":"1.6",opacity:".85"});
+    if(j%2===0) p.setAttribute("class","slide");
+    gSash.appendChild(p);
+  }
+  function lab(x,y,txt,fill,size,anchor,rot){
+    var t=el("text",{x:x,y:y,fill:fill||"#8fa3b0","font-size":size||"10","text-anchor":anchor||"middle"});
+    if(rot) t.setAttribute("transform","rotate(-90 "+x+" "+y+")");
+    t.textContent=txt; gLabels.appendChild(t); return t;
+  }
+  lab(210, 40, ar(o.W,2)+" × "+ar(o.H,2)+" م · "+ar(o.sashes,0)+" ضلفة","#ffd08a","11");
+  lab(210, 296, ar(o.unitW,1)+" كجم · قطاع "+ar(o.profL,2)+" م · زجاج "+ar(o.gt,0)+" مم","#dbe9f1","10.5");
+  var dx=x0-30;
+  gDims.appendChild(el("line",{x1:dx,y1:y0,x2:dx,y2:y0+ph,stroke:"#6aa9ff","stroke-width":"1"}));
+  gDims.appendChild(el("line",{x1:dx-4,y1:y0,x2:dx+4,y2:y0,stroke:"#6aa9ff","stroke-width":"1"}));
+  gDims.appendChild(el("line",{x1:dx-4,y1:y0+ph,x2:dx+4,y2:y0+ph,stroke:"#6aa9ff","stroke-width":"1"}));
+  lab(dx-8, y0+ph/2, ar(o.H,2)+" م","#9fc7ff","10","middle",true);
+}
+
+function drawTable(o){
+  var tb=$("detTbl").querySelector("tbody"); tb.textContent="";
+  var rows=[
+    ["مساحة الوحدة", ar(o.area,3)+" م²", ar(o.W,2)+" × "+ar(o.H,2)],
+    ["محيط الوحدة", ar(o.perUnit,2)+" م", "٢ × ("+ar(o.W,2)+" + "+ar(o.H,2)+")"],
+    ["عرض الضلفة", ar(o.sashW,2)+" م", ar(o.W,2)+" ÷ "+ar(o.sashes,0)],
+    ["محيط الضلفة", ar(o.perSash,2)+" م", "٢ × ("+ar(o.sashW,2)+" + "+ar(o.H,2)+")"],
+    ["القوائم الوسطى", ar(o.mull,2)+" م", "("+ar(o.sashes,0)+" − ١) × "+ar(o.H,2)],
+    ["طول القطاع", ar(o.profL,2)+" م", "محيط الوحدة + الضلف + القوائم"],
+    ["وزن القطاع", ar(o.profW,2)+" كجم", ar(o.profL,2)+" × "+ar(o.pw,2)],
+    ["مساحة الزجاج", ar(o.glassA,3)+" م²", ar(o.area,3)+" × "+ar(o.gr,2)],
+    ["وزن الزجاج", ar(o.glassW,2)+" كجم", ar(o.glassA,3)+" × "+ar(o.gt/1000,3)+" × ٢٥٠٠"],
+    ["الكوالين", ar(o.locks,0), "واحد لكل ضلفة"],
+    ["المفصلات", ar(o.hinges,0), o.type==="hinged"? "٣ لكل ضلفة (مفصلي)" : "صفر (سحاب)"],
+    ["وزن الوحدة", ar(o.unitW,2)+" كجم", "قطاع + زجاج"],
+    ["الوزن لكل م²", ar(o.wm,2)+" كجم/م²", ar(o.unitW,2)+" ÷ "+ar(o.area,3)],
+    ["إجمالي العدد", ar(o.unitW*o.cnt,1)+" كجم", ar(o.cnt,0)+" وحدة × "+ar(o.unitW,1)]
+  ];
+  rows.forEach(function(r){
+    var tr=document.createElement("tr");
+    tr.innerHTML="<td>"+r[0]+"</td><td><b>"+r[1]+"</b></td><td class='muted'>"+r[2]+"</td>";
+    tb.appendChild(tr);
+  });
+}
+
+var snd=false, actx=null;
+function beep(f,dur,vol){ if(!snd) return;
+  try{ if(!actx) actx=new (window.AudioContext||window.webkitAudioContext)();
+    var o=actx.createOscillator(), g=actx.createGain(); o.type="sine"; o.frequency.value=f; g.gain.value=vol||0.05;
+    o.connect(g); g.connect(actx.destination); o.start();
+    g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime+(dur||0.09));
+    o.stop(actx.currentTime+(dur||0.09)); }catch(e){} }
+
+function pair(rid,nid,vid,dec){
+  var r=$(rid), n=$(nid), v=$(vid);
+  function set(val){
+    val=Math.max(parseFloat(r.min), Math.min(parseFloat(r.max), val));
+    r.value=val; n.value=val; if(v) v.textContent=ar(val,dec);
+    compute();
+  }
+  r.addEventListener("input",function(){ set(parseFloat(r.value)); });
+  n.addEventListener("input",function(){ set(parseFloat(n.value)||0); });
+}
+pair("cnt","cntN","cntV",0); pair("w","wN","wV",2); pair("h","hN","hV",2); pair("sash","sashN","sashV",0);
+pair("pw","pwN","pwV",2); pair("gt","gtN","gtV",0); pair("gr","grN","grV",2);
+$("type").addEventListener("change",function(){ compute(); beep(520,.07,.04); });
+
+var PRESETS={
+  win:{cnt:1,w:1.4,h:1.4,sash:2,pw:1.6,gt:6,type:"slide",gr:0.85},
+  door:{cnt:1,w:1.0,h:2.2,sash:1,pw:2.2,gt:8,type:"hinged",gr:0.8},
+  wide:{cnt:1,w:2.4,h:1.6,sash:3,pw:1.8,gt:6,type:"slide",gr:0.88},
+  tall:{cnt:1,w:1.2,h:2.4,sash:2,pw:2.0,gt:8,type:"slide",gr:0.85}
+};
+Array.prototype.forEach.call(document.querySelectorAll("#presets button"),function(b){
+  b.addEventListener("click",function(){
+    var p=PRESETS[b.getAttribute("data-p")]; if(!p) return;
+    Array.prototype.forEach.call(document.querySelectorAll("#presets button"),function(x){x.classList.remove("on");});
+    b.classList.add("on");
+    ["cnt","w","h","sash","pw","gt","gr"].forEach(function(k){
+      $(k).value=p[k]; $(k+"N").value=p[k];
+      var v=$(k+"V"); if(v) v.textContent=ar(p[k],(k==="w"||k==="h"||k==="pw"||k==="gr")?2:0);
+    });
+    $("type").value=p.type;
+    compute(); beep(620,.1,.05);
+  });
+});
+$("sndBtn").addEventListener("click",function(){
+  snd=!snd; this.setAttribute("aria-pressed", snd?"true":"false");
+  this.textContent=snd?"الصوت: مفتوح":"الصوت: مقفول"; if(snd) beep(440,.1,.05);
+});
+document.querySelectorAll("#presets button")[0].classList.add("on");
+compute();
+})();
+</script>
+</body>
+</html>
